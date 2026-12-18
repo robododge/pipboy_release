@@ -43,7 +43,8 @@ notes - a few misc notes that I grabbed as I was working out how to do this.
 
 Runs on Raspberry Pi OS (Debian trixie) on a Pi 3 with a 7" HDMI touchscreen
 (1024x600). The original 480x320 layout is scaled fullscreen with
-`pygame.SCALED`, and everything can be driven by touch.
+`pygame.SCALED`, and everything can be driven by touch. See
+[RELEASE_NOTES.md](RELEASE_NOTES.md) for screenshots, hardware and setup.
 
 - `run-pipboy.sh` - launcher (refreshes the INV screen, starts the UI); add it to
   desktop autostart to boot straight into the pipboy
@@ -59,6 +60,10 @@ Runs on Raspberry Pi OS (Debian trixie) on a Pi 3 with a 7" HDMI touchscreen
   switches output between the screen's HDMI speakers and a bluetooth speaker
 - `spin.py` - SPIN tab: pick a spin class instructor, book classes, see their
   favourite phrases, with an animated rider on a spin bike
+- `setup-hotspot.sh` - saves a phone hotspot as backup Wi-Fi so the clock can sync
+  away from home (asks for the name and password; nothing is stored in the repo)
+- `pair-bluetooth-speaker.sh` - scans for, pairs and trusts a bluetooth speaker
+  for the RADIO screen's BLUETOOTH output
 
 Python packages come from Raspberry Pi OS (`python3-pygame`, `python3-rpi-lgpio`,
 `python3-requests`) plus `noise` and `pyky040` in a venv created with
